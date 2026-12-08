@@ -115,7 +115,6 @@ I'm **Jean Claude Luja**, a BSIT student at **CCSF Pampanga** who loves building
 
 <img src="https://streak-stats.demolab.com?user=clmv23&background=16130F&border=342C23&stroke=342C23&ring=EEA66A&fire=EEA66A&currStreakNum=EBE3D6&sideNums=EBE3D6&currStreakLabel=EEA66A&sideLabels=B5AA9A&dates=8A7F70&border_radius=16" alt="GitHub streak" width="100%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=clmv23&bg_color=16130f&color=b5aa9a&line=eea66a&point=f6c48f&area=true&area_color=eea66a&title_color=ebe3d6&hide_border=true&radius=16&custom_title=Contributions%20in%20the%20last%2030%20days" alt="Contribution graph" width="100%">
 
 </div>
 

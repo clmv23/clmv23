@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Jean Claude Luja — Web &amp; Game Developer">
+  <defs>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#eea66a" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#eea66a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c0703a" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#c0703a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6c48f"/>
+      <stop offset="1" stop-color="#e08a4a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ebe3d6" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .a { animation: drift 14s ease-in-out infinite alternate; }
+      .b { animation: drift 18s ease-in-out infinite alternate-reverse; }
+      @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(90px, 30px); } }
+      .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+      .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; } .d4 { animation-delay: .85s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      .dot { animation: pulse 2s ease-out infinite; transform-origin: 86px 86px; }
+      @keyframes pulse { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(3); } }
+      .serif { font-family: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#16130f"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="a" cx="930" cy="60" r="320" fill="url(#glowA)"/>
+    <circle class="b" cx="160" cy="330" r="260" fill="url(#glowB)"/>
+
+    <g class="rise d1">
+      <circle cx="86" cy="86" r="5" fill="#5fd38d"/>
+      <circle class="dot" cx="86" cy="86" r="5" fill="#5fd38d"/>
+      <text x="102" y="91" class="mono" font-size="15" letter-spacing="1.5" fill="#b5aa9a">BUILDING FOR THE WEB SINCE 2023 · PAMPANGA, PH</text>
+    </g>
+    <text x="72" y="190" class="serif rise d2" font-size="92" fill="#ebe3d6" letter-spacing="-2">Jean Claude <tspan font-style="italic" fill="url(#name)">Luja</tspan></text>
+    <text x="76" y="246" class="mono rise d3" font-size="22" fill="#eea66a" letter-spacing=".5">Web &amp; Game Developer</text>
+    <text x="76" y="280" class="rise d4" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#b5aa9a">Frontend first · full stack when needed · games in Roblox Studio</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="23.5" fill="none" stroke="#ebe3d6" stroke-opacity=".1"/>
+</svg>

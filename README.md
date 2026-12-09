@@ -65,22 +65,22 @@ I'm **Jean Claude Luja**, a BSIT student at **CCSF Pampanga** who loves building
 
 <table>
   <tr>
-    <td width="44"><img src="assets/logos/rignexa.svg" width="36" height="36" alt=""></td>
+    <td align="center"><img src="assets/logos/rignexa.svg" width="40" height="40" alt=""></td>
     <td><a href="https://clmv23githubio.vercel.app/project?p=rignexa-3d"><b>RigNexa 3D</b></a><br><sub>Assemble a PC in 3D, diagnose faults and take quizzes</sub></td>
     <td align="right"><a href="https://rignexa-3d.vercel.app/">Live ↗</a></td>
   </tr>
   <tr>
-    <td width="44"><img src="assets/logos/uniflow.svg" width="36" height="36" alt=""></td>
+    <td align="center"><img src="assets/logos/uniflow.svg" width="40" height="40" alt=""></td>
     <td><a href="https://clmv23githubio.vercel.app/project?p=uniflow"><b>UniFlow</b></a><br><sub>AI-powered academic workspace for classes, deadlines and thesis prep</sub></td>
     <td align="right"><a href="https://uniflow-ochre.vercel.app/">Live ↗</a></td>
   </tr>
   <tr>
-    <td width="44"><img src="assets/logos/nurseready.svg" width="36" height="36" alt=""></td>
+    <td align="center"><img src="assets/logos/nurseready.svg" width="40" height="40" alt=""></td>
     <td><a href="https://clmv23githubio.vercel.app/project?p=nurseready"><b>NurseReady</b></a><br><sub>PNLE reviewer with rationales, timed mock exams and progress tracking</sub></td>
     <td align="right"><a href="https://nurseready.vercel.app/">Live ↗</a></td>
   </tr>
   <tr>
-    <td width="44"><img src="assets/logos/panda.jpg" width="36" height="36" alt=""></td>
+    <td align="center"><img src="assets/logos/panda.jpg" width="40" height="40" alt=""></td>
     <td><a href="https://clmv23githubio.vercel.app/project?p=panda-sanctuary-tycoon"><b>Panda Sanctuary Tycoon</b></a><br><sub>A Roblox tycoon game I built solo, live in beta</sub></td>
     <td align="right"><a href="https://www.roblox.com/games/84662735017763/Panda-Sanctuary-Tycoon">Play ↗</a></td>
   </tr>

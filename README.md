@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=EEA66A&center=true&vCenter=true&width=620&lines=Building+interfaces+people+enjoy+using;3D+web+apps+with+React+%2B+Three.js;Leading+UI%2FUX+for+the+AutoService+capstone;Making+games+in+Roblox+Studio" alt="Typing intro">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=EEA66A&center=true&vCenter=true&width=620&lines=Building+interfaces+people+enjoy+using;3D+labs+for+electronics%2C+PCs+and+anatomy;Leading+UI%2FUX+for+the+AutoService+capstone;Giant+parol+light+shows+in+the+browser;Making+games+in+Roblox+Studio" alt="Typing intro">
 
 <br>
 
@@ -22,58 +22,67 @@ I'm **Jean Claude Luja**, a BSIT student at **CCSF Pampanga** who loves building
 - 🎬 Editing motion graphics on the side, which is why I care so much about timing and animation
 - 💬 Want to know more? Ask the AI assistant or say hi in the community chat on my **[portfolio](https://clmv23githubio.vercel.app/)**
 
-## 🚀 Featured work
+## 🚀 Highlights
 
-> Live demos only. Tap a screenshot to try it.
+> Live demos only. Tap a screenshot to try it, or a title for the full story on my portfolio.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://auto-service-lemon.vercel.app/"><img src="assets/autoservice.jpg" alt="AutoService" width="100%"></a>
-      <h3>AutoService</h3>
-      <sub>NEXT.JS · TYPESCRIPT · FIGMA · CAPSTONE</sub>
+      <h3><img src="assets/logos/autoservice.png" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=autoservice">AutoService</a></h3>
+      <sub>CAPSTONE · NEXT.JS · TYPESCRIPT · FIGMA</sub>
       <p>Workshop management platform: vehicle tracking, service intake, mechanic dispatching and automated quotations. I lead the Service Advisor module and the UI/UX.</p>
       <a href="https://auto-service-lemon.vercel.app/"><b>Live demo ↗</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://rignexa-3d.vercel.app/"><img src="assets/rignexa3d.jpg" alt="RigNexa 3D" width="100%"></a>
-      <h3>RigNexa 3D</h3>
-      <sub>REACT · THREE.JS · TYPESCRIPT · VITE</sub>
-      <p>An all-in-one computer lab: assemble a PC step by step in 3D with compatibility checks, diagnose simulated faults and take quizzes.</p>
-      <a href="https://rignexa-3d.vercel.app/"><b>Live demo ↗</b></a>
+      <a href="https://circuitforge-3d.vercel.app/"><img src="assets/circuitforge3d.jpg" alt="CircuitForge 3D" width="100%"></a>
+      <h3><img src="assets/logos/circuitforge.svg" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=circuitforge-3d">CircuitForge 3D</a></h3>
+      <sub>ELECTRONICS LAB · REACT · THREE.JS · TYPESCRIPT</sub>
+      <p>A virtual electronics lab: wire circuits on a 3D breadboard, run them through a DC simulator, fix broken circuits and work through graded labs.</p>
+      <a href="https://circuitforge-3d.vercel.app/"><b>Live demo ↗</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://nursespace3d.vercel.app/"><img src="assets/nursespace3d.jpg" alt="NurseSpace 3D" width="100%"></a>
-      <h3>NurseSpace 3D</h3>
-      <sub>REACT · THREE.JS · TYPESCRIPT · VITE</sub>
+      <h3><img src="assets/logos/nursespace.svg" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=nursespace-3d">NurseSpace 3D</a></h3>
+      <sub>ANATOMY REVIEWER · REACT · THREE.JS · TYPESCRIPT</sub>
       <p>Interactive 3D anatomy reviewer for nursing students: 11 body systems, label quizzes and a study library, all in the browser.</p>
       <a href="https://nursespace3d.vercel.app/"><b>Live demo ↗</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://uniflow-ochre.vercel.app/"><img src="assets/uniflow.jpg" alt="UniFlow" width="100%"></a>
-      <h3>UniFlow</h3>
-      <sub>NEXT.JS · TYPESCRIPT · SUPABASE · AI</sub>
-      <p>AI-powered academic workspace: plan classes and deadlines, study from your own materials and rehearse thesis defenses.</p>
-      <a href="https://uniflow-ochre.vercel.app/"><b>Live demo ↗</b></a>
+      <a href="https://ligligan-parul-3d-studio.vercel.app/"><img src="assets/ligligan.jpg" alt="Ligligan Parul 3D Studio" width="100%"></a>
+      <h3><img src="assets/logos/ligligan.svg" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=ligligan-parul-3d-studio">Ligligan Parul 3D Studio</a></h3>
+      <sub>CREATIVE TOOL · REACT · THREE.JS · TYPESCRIPT</sub>
+      <p>Design a giant parol inspired by San Fernando, Pampanga, sequence its lights on a timeline and play it as a night-festival show.</p>
+      <a href="https://ligligan-parul-3d-studio.vercel.app/"><b>Live demo ↗</b></a>
     </td>
   </tr>
+</table>
+
+### More projects
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://nurseready.vercel.app/"><img src="assets/nurseready.jpg" alt="NurseReady" width="100%"></a>
-      <h3>NurseReady</h3>
-      <sub>NEXT.JS · REACT · TAILWIND · SUPABASE</sub>
-      <p>Mobile-friendly PNLE reviewer with practice questions, rationales, timed mock exams and progress tracking.</p>
-      <a href="https://nurseready.vercel.app/"><b>Live demo ↗</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.roblox.com/games/84662735017763/Panda-Sanctuary-Tycoon"><img src="assets/panda.jpg" alt="Panda Sanctuary Tycoon" width="100%"></a>
-      <h3>Panda Sanctuary Tycoon</h3>
-      <sub>ROBLOX STUDIO · LUAU · SOLO</sub>
-      <p>A panda-collecting tycoon game I built on my own: hatch eggs, collect 20 pandas and grow your sanctuary. Live on Roblox in beta.</p>
-      <a href="https://www.roblox.com/games/84662735017763/Panda-Sanctuary-Tycoon"><b>Play on Roblox ↗</b></a>
-    </td>
+    <td width="44"><img src="assets/logos/rignexa.svg" width="36" height="36" alt=""></td>
+    <td><a href="https://clmv23githubio.vercel.app/project?p=rignexa-3d"><b>RigNexa 3D</b></a><br><sub>Assemble a PC in 3D, diagnose faults and take quizzes</sub></td>
+    <td align="right"><a href="https://rignexa-3d.vercel.app/">Live ↗</a></td>
+  </tr>
+  <tr>
+    <td width="44"><img src="assets/logos/uniflow.svg" width="36" height="36" alt=""></td>
+    <td><a href="https://clmv23githubio.vercel.app/project?p=uniflow"><b>UniFlow</b></a><br><sub>AI-powered academic workspace for classes, deadlines and thesis prep</sub></td>
+    <td align="right"><a href="https://uniflow-ochre.vercel.app/">Live ↗</a></td>
+  </tr>
+  <tr>
+    <td width="44"><img src="assets/logos/nurseready.svg" width="36" height="36" alt=""></td>
+    <td><a href="https://clmv23githubio.vercel.app/project?p=nurseready"><b>NurseReady</b></a><br><sub>PNLE reviewer with rationales, timed mock exams and progress tracking</sub></td>
+    <td align="right"><a href="https://nurseready.vercel.app/">Live ↗</a></td>
+  </tr>
+  <tr>
+    <td width="44"><img src="assets/logos/panda.jpg" width="36" height="36" alt=""></td>
+    <td><a href="https://clmv23githubio.vercel.app/project?p=panda-sanctuary-tycoon"><b>Panda Sanctuary Tycoon</b></a><br><sub>A Roblox tycoon game I built solo, live in beta</sub></td>
+    <td align="right"><a href="https://www.roblox.com/games/84662735017763/Panda-Sanctuary-Tycoon">Play ↗</a></td>
   </tr>
 </table>
 

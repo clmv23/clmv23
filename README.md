@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=EEA66A&center=true&vCenter=true&width=620&lines=Building+interfaces+people+enjoy+using;3D+labs+for+electronics%2C+PCs+and+anatomy;Leading+UI%2FUX+for+the+AutoService+capstone;Giant+parol+light+shows+in+the+browser;Making+games+in+Roblox+Studio" alt="Typing intro">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=EEA66A&center=true&vCenter=true&width=620&lines=Building+interfaces+people+enjoy+using;3D+labs+for+electronics%2C+PCs+and+anatomy;Leading+UI%2FUX+for+the+AutoService+capstone;A+3D+Solar+System+you+can+fly+through;Making+games+in+Roblox+Studio" alt="Typing intro">
 
 <br>
 
@@ -52,11 +52,11 @@ I'm **Jean Claude Luja**, a BSIT student at **CCSF Pampanga** who loves building
       <a href="https://nursespace3d.vercel.app/"><b>Live demo ↗</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ligligan-parul-3d-studio.vercel.app/"><img src="assets/ligligan.jpg" alt="Ligligan Parul 3D Studio" width="100%"></a>
-      <h3><img src="assets/logos/ligligan.svg" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=ligligan-parul-3d-studio">Ligligan Parul 3D Studio</a></h3>
-      <sub>CREATIVE TOOL · REACT · THREE.JS · TYPESCRIPT</sub>
-      <p>Design a giant parol inspired by San Fernando, Pampanga, sequence its lights on a timeline and play it as a night-festival show.</p>
-      <a href="https://ligligan-parul-3d-studio.vercel.app/"><b>Live demo ↗</b></a>
+      <a href="https://space-explorer-3d-flame.vercel.app/#/explore"><img src="assets/spaceexplorer3d.jpg" alt="Space Explorer 3D" width="100%"></a>
+      <h3><img src="assets/logos/spaceexplorer.svg" width="26" height="26" align="top" alt=""> <a href="https://clmv23githubio.vercel.app/project?p=space-explorer-3d">Space Explorer 3D</a></h3>
+      <sub>ASTRONOMY LAB · REACT · THREE.JS · JAVASCRIPT</sub>
+      <p>Explore a 3D Solar System on real orbital elements, compare worlds with real data, see constellations at real depth and take three levels of quizzes.</p>
+      <a href="https://space-explorer-3d-flame.vercel.app/#/explore"><b>Live demo ↗</b></a>
     </td>
   </tr>
 </table>
@@ -64,6 +64,11 @@ I'm **Jean Claude Luja**, a BSIT student at **CCSF Pampanga** who loves building
 ### More projects
 
 <table>
+  <tr>
+    <td align="center"><img src="assets/logos/ligligan.svg" width="40" height="40" alt=""></td>
+    <td><a href="https://clmv23githubio.vercel.app/project?p=ligligan-parul-3d-studio"><b>Ligligan Parul 3D Studio</b></a><br><sub>Design a giant parol in 3D and play its light show at night</sub></td>
+    <td align="right"><a href="https://ligligan-parul-3d-studio.vercel.app/">Live ↗</a></td>
+  </tr>
   <tr>
     <td align="center"><img src="assets/logos/rignexa.svg" width="40" height="40" alt=""></td>
     <td><a href="https://clmv23githubio.vercel.app/project?p=rignexa-3d"><b>RigNexa 3D</b></a><br><sub>Assemble a PC in 3D, diagnose faults and take quizzes</sub></td>
